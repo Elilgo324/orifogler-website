@@ -6,10 +6,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ori Fogler – Resume</title>
   <meta name="description"
-    content="Ori Fogler – Senior Algorithms &amp; AI Researcher. Experience at Via Transportation, IAF AI Sector, and Bar-Ilan University. Specialist in route planning, optimization, robotics, and machine learning." />
+    content="Ori Fogler – PhD Candidate &amp; Senior Applied Scientist. Experience at Via Transportation, IAF AI Sector, and Bar-Ilan University. Specialist in route planning, optimization, robotics, and machine learning." />
   <link rel="canonical" href="https://orifogler.com/resume.html" />
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Ori Fogler – Senior Algorithms &amp; AI Researcher" />
+  <meta property="og:title" content="Ori Fogler – PhD Candidate &amp; Senior Applied Scientist" />
   <meta property="og:description"
     content="Algorithms researcher specializing in routing, optimization, and robotics. Experience at Via Transportation, IAF AI Sector, and Bar-Ilan University." />
   <meta property="og:url" content="https://orifogler.com/resume.html" />
@@ -304,7 +304,7 @@
     @media print {
       @page {
         size: A4;
-        margin: 1.2cm;
+        margin: 12mm 15mm;
 
         /* Clear running headers/footers where supported (Chrome may still show date/URL from print dialog) */
         @top-left {
@@ -394,8 +394,13 @@
         font-size: 9.5pt;
       }
 
-      .item li {
+      .item li,
+      .skills-grid,
+      ul.awards li {
         font-size: 9pt;
+      }
+
+      .item li {
         margin: 1px 0;
       }
 
@@ -431,7 +436,7 @@
     <a href="siddur/">Siddur</a>
     <a href="apps/TSPartner.html">Apps</a>
     <a href="resume.html">Resume</a>
-    <button class="nav-pdf" onclick="window.print()" aria-label="Download as PDF">
+    <a class="nav-pdf" href="Ori-Fogler-CV.pdf" download="Ori-Fogler-CV.pdf">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
         stroke-linejoin="round" aria-hidden="true">
         <path d="M12 4v12" />
@@ -439,16 +444,14 @@
         <path d="M4 20h16" />
       </svg>
       Download PDF
-    </button>
+    </a>
   </nav>
 
   <main class="page">
     <header class="resume">
       <div>
         <h1>Ori Fogler</h1>
-        <div class="role">Senior Algorithms &amp; AI Researcher</div>
-        <p class="summary">Specializing in AI-driven optimization and large-scale decision systems, with a track record of
-          taking complex algorithmic problems from formulation and research to production.</p>
+        <div class="role">PhD Candidate &amp; Senior Applied Scientist</div>
       </div>
       <div class="contact">
         <a href="mailto:me@orifogler.com">
@@ -478,45 +481,21 @@
     </header>
 
     <section>
-      <h2>Experience</h2>
-
-      <div class="item">
-        <div class="item-head">
-          <h3>Via Transportation</h3>
-          <div class="dates">2023 – Present</div>
-        </div>
-        <div class="role-line">Senior Algorithms &amp; AI Researcher</div>
-        <ul>
-          <li>Research and develop large-scale offline resource allocation algorithms for thousands of rides and vehicles across product
-            variants, incorporating RL-based algorithm selection at each stage.</li>
-          <li>Design and implement core routing constraints (e.g., acceptable detours) for high-performance, real-time
-            decision-making, increasing rides served per vehicle while reducing
-            operational cost.</li>
-          <li>Maintain end-to-end ownership of core algorithmic components, partnering with engineering and product
-            teams from design through production rollout.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-head">
-          <h3>Ofek 324 Unit, AI Department</h3>
-          <div class="dates">2020 – 2023</div>
-        </div>
-        <div class="role-line">Algorithms &amp; AI Researcher</div>
-        <ul>
-          <li>Formulated algorithmic solutions for operational challenges, leveraging
-            discrete optimization and machine learning.</li>
-          <li>Developed a "Waze for aircraft" routing engine, implementing multi-objective pathfinding algorithms and
-            solving Traveling Salesperson Problems (TSP) on random graphs.</li>
-          <li>Led end-to-end project lifecycles, mentored junior team members, and managed direct relationships with
-            operational end-users to align technical specifications with real-world needs.</li>
-        </ul>
-      </div>
-
-    </section>
-
-    <section>
       <h2>Education</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>PhD Candidate in Computer Science — Bar-Ilan University</h3>
+          <div class="dates">2026 – Present</div>
+        </div>
+        <div class="role-line"><a href="https://idansc.github.io/multimodal-lab/">The Multimodal Lab</a> · Advised by Dr. Idan Schwartz</div>
+        <ul>
+          <li><strong>Embodied AI:</strong> Investigating how visual surroundings influence VLM answers and training
+            embodied agents to solve escape-room-style puzzles using GRPO and OPSD.</li>
+          <li><strong>Knowledge–behavior gap:</strong> Studying discrepancies between what vision and language models know
+            and how they act, and developing methods to reduce these gaps.</li>
+        </ul>
+      </div>
 
       <div class="item">
         <div class="item-head">
@@ -525,20 +504,10 @@
         </div>
         <div class="role-line">Summa cum laude · grade 97</div>
         <ul>
-          <li>Thesis: <a href="https://u.cs.biu.ac.il/~agmon/FoglerIROS22.pdf">Multi-Robot Dynamic Swarm Disablement</a>
-            — published at IROS 2022.</li>
-          <li>Presented at <a href="https://u.cs.biu.ac.il/~agmon/arms2022/program.html">ARMS 2022</a> (Autonomous Robot
-            &amp; Multi-Robot Systems Workshop).</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-head">
-          <h3><a href="https://u.cs.biu.ac.il/~agmon/index.html">SMART Robotics Lab</a></h3>
-          <div class="dates">2022 – 2023</div>
-        </div>
-        <ul>
-          <li>Research: Weight-Constrained Shortest Path with k-Circular Budget-zones.</li>
+          <li><strong>Publication (IROS 2022):</strong> Ori Fogler and Noa Agmon.
+            <a href="https://u.cs.biu.ac.il/~agmon/FoglerIROS22.pdf">Multi-Robot Dynamic Swarm Disablement</a>.</li>
+          <li><strong>Presentation (<a href="https://u.cs.biu.ac.il/~agmon/arms2022/program.html">ARMS 2022</a>):</strong>
+            Autonomous Robot &amp; Multi-Robot Systems Workshop.</li>
         </ul>
       </div>
 
@@ -549,21 +518,56 @@
         </div>
         <div class="role-line">Summa cum laude · grade 96.5 · ranked #1 among graduates</div>
         <ul>
-          <li><strong><a href="https://www.youtube.com/watch?v=arA5WKuZw2M">HumanizingZeroHex</a>:</strong> Modeled human Hex play at four skill levels
-            using learned temperatures for an AlphaZero agent’s MCTS move distributions.</li>
+          <li><strong><a href="https://www.youtube.com/watch?v=arA5WKuZw2M">HumanizingZeroHex</a>:</strong> Learned temperature parameters from human gameplay data to adapt AlphaZero’s MCTS move distributions to four human skill levels.</li>
         </ul>
       </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>Via Transportation</h3>
+          <div class="dates">2023 – Present</div>
+        </div>
+        <div class="role-line">Senior Applied Scientist</div>
+        <ul>
+          <li>Develop large-scale offline optimization algorithms for allocating thousands of rides to vehicles.
+            Use reinforcement learning for adaptive operator selection throughout the optimization process.</li>
+          <li>Reduced end-to-end algorithm runtime from 60 minutes to 3 minutes by identifying and optimizing performance bottlenecks.</li>
+          <li>Design and implement core routing constraints (e.g., acceptable detours) for high-performance, real-time
+            decision-making, increasing rides served per vehicle while reducing
+            operational cost.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <h3>Ofek 324 Unit, AI Department</h3>
+          <div class="dates">2020 – 2023</div>
+        </div>
+        <div class="role-line">Algorithms &amp; AI Researcher</div>
+        <ul>
+          <li>Developed algorithms for operational planning using discrete optimization and machine learning.</li>
+          <li>Developed a “Waze for aircraft” routing engine using multi-objective pathfinding algorithms and
+            Traveling Salesperson Problem (TSP) solvers on random graphs.</li>
+          <li>Led algorithm development projects, mentored junior researchers, and translated operational requirements
+            into mathematical formulations.</li>
+        </ul>
+      </div>
+
     </section>
 
     <section>
       <h2>Skills</h2>
       <dl class="skills-grid">
         <dt>Languages</dt>
-        <dd>Python (primary) and SQL. Contributed to Rust and other common languages.</dd>
+        <dd>Python (primary) and SQL. Contributed to Rust.</dd>
         <dt>Tools</dt>
-        <dd>Agentic coding (Cursor, Codex, Claude Code) · Git · Jenkins · Coralogix · Snowflake</dd>
+        <dd>Agentic coding (Claude Code, Codex, Cursor) · Git · Jenkins · Coralogix · Snowflake</dd>
         <dt>Domains</dt>
-        <dd>Algorithms &amp; Optimization · Artificial Intelligence · RL · Resource Allocation</dd>
+        <dd>Artificial Intelligence · Algorithms &amp; Optimization · RL · Resource Allocation</dd>
         <dt>Spoken</dt>
         <dd>Hebrew (native) · English (fluent)</dd>
       </dl>
@@ -572,7 +576,6 @@
     <section>
       <h2>Achievements &amp; Recognition</h2>
       <ul class="awards">
-        <li>Graduated B.Sc. and M.Sc. summa cum laude; ranked #1 among B.Sc. graduates.</li>
         <li>Author of two books and a weekly article on Parashat Hashavua (<a
             href="https://orifogler.com/hagigey/">orifogler.com/hagigey</a>).</li>
         <li>Recognized with special certificates for unique contribution to smart systems in the Air Force.</li>
